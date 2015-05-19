@@ -19,9 +19,14 @@ gcompile, /package, '/absolute/path/to/myPackage/make_myPackage.pro'
 ```
 
 
+The ultimate goal of **gcompile** is to provide a compile the required 
+routines through
+**gcompile**, instead of using the IDL_PATH system variable.
+
 ***
 
-The purpose of `gcompile` is actually the same as [FILE_COMPILE](https://www.physics.wisc.edu/~craigm/idl/down/file_compile.pro) by Craig Markwardt, the main difference being the error handling.
+The purpose of `gcompile` is actually the same as 
+[FILE_COMPILE](https://www.physics.wisc.edu/~craigm/idl/down/file_compile.pro) by Craig Markwardt, the main difference being the error handling.
 
 
 
