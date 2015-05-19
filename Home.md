@@ -15,7 +15,7 @@ Also, you may compile and initialize an *IDL software package*
 (i.e. a self consistent collection of IDL routines) as follows:
 
 ```IDL
-gcompile, '/absolute/path/to/myPackage/make_myPackage.pro'
+gcompile, /package,'/absolute/path/to/myPackage/make_myPackage.pro'
 ```
 
 
