@@ -8,15 +8,23 @@ built in command `.COMPILE`, i.e. you may compile an IDL source file
 at runtime as follows:
 
 ```IDL
-gcompile, '/absolute/path/to/myProc.pro'
+gcompile, '/path/to/myProc.pro'
 ```
 
 Also, you may compile and initialize an *IDL software package*
 (i.e. a self consistent collection of IDL routines) as follows:
 
 ```IDL
-gcompile, /package, '/absolute/path/to/myPackage/make_myPackage.pro'
+gcompile, /package, '/path/to/myPackage/make_myPackage.pro'
 ```
+
+The `gcompile` procedure won't recompile a compiled 
+routine.  To clear the list of compiled routines:
+
+```IDL
+gcompile, /clear
+```
+
 
 
 The ultimate goal of **gcompile** is to provide a compile the required 
