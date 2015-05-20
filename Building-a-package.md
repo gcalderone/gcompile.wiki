@@ -51,13 +51,15 @@ Routines handled via **gcompile** should not use the `@` syntax and
 
 The **gcompile** package provides the `gcompile_makepkg` script to automatically prepare a *package initialization procedure*.  Currently the script runs only on Linux.  The procedure is outlined below:
 
-* collect all files elated to the package in a single directory (subdirectories are allowed);
+* collect all files related to the package in a single directory (subdirectories are allowed), e.g. `/path/to/myPackage`;
 
-* in the package directory run:
-```
-/path/to/gcompile/gcompile_makepkg packageName
-```
+* the `gcompile_makepkg script is located in the same directory as the `gcompile.pro` routine, e.g. `/path/to/gcompile`.  In a terminal run the commands:
 
+```
+cd `/path/to/myPackage`
+/path/to/gcompile/gcompile_makepkg myPackage
+```
+where `myPackage` is the package name;
 
 
 
