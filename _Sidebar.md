@@ -1,5 +1,5 @@
-[Main wiki](https://github.com/gcalderone/gcompile/wiki)
+[->Main wiki](https://github.com/gcalderone/gcompile/wiki)
 
-Motivation
+[-> Motivation](https://github.com/gcalderone/gcompile/wiki/Motivation)
 
-Building a package
+[-> Building a package](https://github.com/gcalderone/gcompile/wiki/Building-a-package)
