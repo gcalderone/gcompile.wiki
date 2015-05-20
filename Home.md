@@ -27,10 +27,10 @@ gcompile, /clear
 ```
 
 
-
-The ultimate goal of **gcompile** is to provide a compile the required 
-routines through
-**gcompile**, instead of using the IDL_PATH system variable.
+The ultimate goal of **gcompile** is to list the source code 
+dependencies at the beginning of your *main* program, or in
+an IDL initialization procedure, instead of using the `IDL_PATH`
+ system variable.
 
 ***
 
