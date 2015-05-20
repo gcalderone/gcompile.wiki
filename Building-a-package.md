@@ -43,7 +43,7 @@ gcompile, 'path/to/myPackage/make_myPackage.pro' $
 This line may appear anywhere, e.g. in an IDL initialization routine
 or directly in your *main* code.  
 
-Routines handled via **gcompile** should not use the `@` syntax and
+Routines handled by **gcompile** should not use the `@` syntax and
 `RESOLVE_ROUTINE` since the dependencies are likely not reachable through `IDL_PATH`.
 
 
@@ -56,7 +56,7 @@ The **gcompile** package provides the `gcompile_makepkg` script to automatically
 * the `gcompile_makepkg script is located in the same directory as the `gcompile.pro` routine, e.g. `/path/to/gcompile`.  In a terminal run the commands:
 ```
 cd `/path/to/myPackage`
-/path/to/gcompile/gcompile_makepkg myPackage
+perl /path/to/gcompile/gcompile_makepkg myPackage
 ```
 where `myPackage` is the package name.  The file `make_mypackage.pro` will be created;
 
