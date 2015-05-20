@@ -36,7 +36,7 @@ This routine will be saved in a file called `make_mypackage.pro`, located in the
 In order to use *myPackage* you may simply call:
 
 ```IDL
-gcompile, 'path/to/myPackage/make_myPackage.pro' $
+gcompile, 'path/to/myPackage/make_mypackage.pro' $
           [,  KEYWORD1= [, ...]]
 ```
 
