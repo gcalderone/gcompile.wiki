@@ -8,4 +8,4 @@
 
 [Building a package](https://github.com/gcalderone/gcompile/wiki/Building-a-package)
 
-[Support for Astrolib, Coyote and MPFIT libraries](https://github.com/gcalderone/gcompile/wiki/Building-a-package)
+[Support for Astrolib, Coyote and MPFIT libraries](https://github.com/gcalderone/gcompile/wiki/Support-for-Astrolib,-Coyote-and-MPFIT-libraries)
