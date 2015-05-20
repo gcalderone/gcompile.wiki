@@ -54,12 +54,10 @@ Say you wish to compare the results from two different versions of the `mpfit` f
 
 ```IDL
 gcompile, 'path/to/mpfit_myFavoriteVers/make_mpfit.pro'
-
 result1 = MPFIT(...)
 
 gcompile, /clear ;;allow recompilation of MPFIT package
 gcompile, 'path/to/mpfit_AnotherVers/make_mpfit.pro'
-
 result2 = MPFIT(...)
 
 (compare results...)
