@@ -4,6 +4,8 @@
 
 [Installation](https://github.com/gcalderone/gcompile/wiki/Installation)
 
-[ :large_blue_circle:   License](https://github.com/gcalderone/gcompile/wiki/License)
+[License](https://github.com/gcalderone/gcompile/wiki/License)
 
-[-> Building a package](https://github.com/gcalderone/gcompile/wiki/Building-a-package)
+[Building a package](https://github.com/gcalderone/gcompile/wiki/Building-a-package)
+
+[Support for Astrolib, Coyote and MPFIT libraries](https://github.com/gcalderone/gcompile/wiki/Building-a-package)
