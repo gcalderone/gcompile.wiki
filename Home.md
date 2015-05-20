@@ -18,8 +18,9 @@ Also, you may compile and initialize an *IDL software package*
 gcompile, /package, '/path/to/myPackage/make_myPackage.pro'
 ```
 
-The `gcompile` procedure won't recompile a compiled 
-routine.  To clear the list of compiled routines:
+The `gcompile` procedure store a list of already compiled 
+routines in order to avoid unnecessary recompilation.  To clear
+this list (and honour subsequent compilation requests):
 
 ```IDL
 gcompile, /clear
