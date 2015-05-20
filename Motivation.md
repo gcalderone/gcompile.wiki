@@ -1,3 +1,8 @@
+The ultimate goal of **gcompile** is to list the source code 
+dependencies at the beginning of your *main* program, or in
+an IDL initialization procedure, instead of using the `IDL_PATH`
+ system variable.
+
 The advantages of this approach are:
 
  * avoid changing the `IDL_PATH` system variable to include new
@@ -15,3 +20,8 @@ The advantages of this approach are:
 If all the user routines are handled through **gcompile**, the
 `IDL_PATH` will simply contains the IDL default system libraries and 
 the **gcompile** directory.
+
+***
+
+The purpose of `gcompile` is actually the same as 
+[FILE_COMPILE](https://www.physics.wisc.edu/~craigm/idl/down/file_compile.pro) by Craig Markwardt, the main difference being the error handling.
