@@ -45,3 +45,8 @@ or directly in your *main* code.
 
 Routines handled via **gcompile** should not use the `@` syntax and
 `RESOLVE_ROUTINE` since the dependencies are likely not reachable through `IDL_PATH`.
+
+
+***
+
+The **gcompile** package provides a [perl](http://www.perl.org/) script to automatically prepare a *package initialization procedure*.  
