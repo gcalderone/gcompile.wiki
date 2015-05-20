@@ -18,14 +18,14 @@ The advantages of this approach are:
  * ensure all packages dependencies are satisfied.
 
 If all the user routines are handled through **gcompile**, the
-`IDL_PATH` will simply contains the IDL default system libraries and 
+`IDL_PATH` will contains only the IDL default system libraries and 
 the **gcompile** directory.
 
 ***
 
 The purpose of `gcompile` is actually very similar to
-[`file_compile`](https://www.physics.wisc.edu/~craigm/idl/down/file_compile.pro) by Craig Markwardt.
-The improvements provided by `gcompile` are:
+[`file_compile`](https://www.physics.wisc.edu/~craigm/idl/down/file_compile.pro) 
+by Craig Markwardt.  The improvements provided by `gcompile` are:
 
 * it issues an error when compilation fails;
 
