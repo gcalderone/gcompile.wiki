@@ -26,18 +26,7 @@ this list (and honour subsequent compilation requests):
 gcompile, /clear
 ```
 
-
-The ultimate goal of **gcompile** is to list the source code 
-dependencies at the beginning of your *main* program, or in
-an IDL initialization procedure, instead of using the `IDL_PATH`
- system variable.
-
 ***
-
-The purpose of `gcompile` is actually the same as 
-[FILE_COMPILE](https://www.physics.wisc.edu/~craigm/idl/down/file_compile.pro) by Craig Markwardt, the main difference being the error handling.
-
-
 
 Author: Giorgio Calderone
 
