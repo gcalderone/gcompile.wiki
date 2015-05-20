@@ -44,5 +44,4 @@ This line may appear anywhere, e.g. in an IDL initialization routine
 or directly in your *main* code.  
 
 Routines handled via **gcompile** should not use the `@` syntax and
-`RESOLVE_ROUTINE` to compile dependencies, since the latter are likely
-not reachable through `IDL_PATH`.
+`RESOLVE_ROUTINE` since the dependencies are likely not reachable through `IDL_PATH`.
