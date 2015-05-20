@@ -1,4 +1,4 @@
-Main wiki
+[Main wiki](https://github.com/gcalderone/gcompile/wiki)
 
 Motivation
 
