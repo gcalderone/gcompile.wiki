@@ -1,4 +1,3 @@
-
 The [Astrolib](http://idlastro.gsfc.nasa.gov/),
 [Coyote](http://www.idlcoyote.com/documents/programs.php) and
 [MPFIT](https://www.physics.wisc.edu/~craigm/idl/fitting.html)
@@ -18,7 +17,7 @@ through IDL_PATH.  The problems with this approach are:
 
 
 With **gcompile** you may solve this problems by using the provided
-`make_*.pro` files.  The whole procedure is outlined below:
+`make_*.pro` files in the `examples` subirectory.  The whole procedure is outlined below:
 
 * download and unpack the three libraries on your local filesystem. 
   The destination paths may be characterized by
@@ -33,7 +32,7 @@ Library and `make_*` routines                                                |  
 
 None of these paths should compare in IDL_PATH.
 
-* copy the `make_*.pro` files provided in the **gcompile** installation directory in the corresponding Astrolib, Coyote and MPFIT directories.
+* copy the provided `examples/make_*.pro` files in the corresponding Astrolib, Coyote and MPFIT directories;
 
 
 * compile the packages as follows:
