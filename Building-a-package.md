@@ -49,4 +49,15 @@ Routines handled via **gcompile** should not use the `@` syntax and
 
 ***
 
-The **gcompile** package provides a [perl](http://www.perl.org/) script to automatically prepare a *package initialization procedure*.  
+The **gcompile** package provides the `gcompile_makepkg` script to automatically prepare a *package initialization procedure*.  Currently the script runs only on Linux.  The procedure is outlined below:
+
+* collect all files elated to the package in a single directory (subdirectories are allowed);
+
+* in the package directory run:
+```
+/path/to/gcompile/gcompile_makepkg packageName
+```
+
+
+
+
