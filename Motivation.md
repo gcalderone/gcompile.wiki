@@ -29,5 +29,7 @@ by Craig Markwardt.  The improvements provided by `gcompile` are:
 
 * it issues an error when compilation fails;
 
-* with the `/package` keyword it runs the *package initialization procedure*, passing the absolute path to package location, and the package optional keywords;
+* with the `/package` keyword it runs the *package initialization procedure*, passing the absolute path
+  to package location, and the package optional keywords;
  
+* it avoids recompilation of already compiled routines.
