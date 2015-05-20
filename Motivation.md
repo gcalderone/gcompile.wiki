@@ -23,5 +23,11 @@ the **gcompile** directory.
 
 ***
 
-The purpose of `gcompile` is actually the same as 
-[FILE_COMPILE](https://www.physics.wisc.edu/~craigm/idl/down/file_compile.pro) by Craig Markwardt, the main difference being the error handling.
+The purpose of `gcompile` is actually very similar to
+[`file_compile`](https://www.physics.wisc.edu/~craigm/idl/down/file_compile.pro) by Craig Markwardt.
+The improvements provided by `gcompile` are:
+
+* it issues an error when compilation fails;
+
+* with the `/package` keyword it runs the *package initialization procedure*, passing the absolute path to package location, and the package optional keywords;
+ 
