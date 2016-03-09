@@ -3,9 +3,7 @@ Welcome to the **gcompile** wiki!
 
 **gcompile** is a runtime compiler for the IDL programming language.
 
-The `gcompile` procedure provides a runtime replacement for the IDL 
-built in command `.COMPILE`, i.e. it lets you compile an IDL source
-file at runtime as follows:
+The `gcompile` procedure provides a runtime replacement for the IDL built in command `.COMPILE`, i.e. it ets you compile an IDL source file at runtime as follows:
 
 ```IDL
 gcompile, '/path/to/myProc.pro'
@@ -33,4 +31,4 @@ The purpose of `gcompile` is actually very similar to [`file_compile`](https://w
 
 * `gcompile` allows compilation of several source files at once (with the `/hold` keyword);
 
-* `gcompile` is deployed with the `gcompile_makepkg`, a Perl script allowing to automatically generate the IDL code to build an [*IDL package*](https://github.com/gcalderone/gcompile/wiki/Building-a-package)
+* `gcompile` is deployed with the `gcompile_makepkg`, a Perl script allowing to automatically generate the IDL code to build an [*IDL package*](https://github.com/gcalderone/gcompile/wiki/IDL-package)
