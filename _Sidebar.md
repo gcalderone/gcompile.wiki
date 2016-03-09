@@ -2,6 +2,6 @@
 
 [Installation](https://github.com/gcalderone/gcompile/wiki/Installation)
 
-[IDL packages](https://github.com/gcalderone/gcompile/wiki/Building-a-package)
+[IDL packages](https://github.com/gcalderone/gcompile/wiki/IDL-packages)
 
 [Support for Astrolib, Coyote and MPFIT libraries](https://github.com/gcalderone/gcompile/wiki/Support-for-Astrolib,-Coyote-and-MPFIT-libraries)
