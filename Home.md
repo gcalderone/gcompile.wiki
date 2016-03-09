@@ -11,26 +11,26 @@ file at runtime as follows:
 gcompile, '/path/to/myProc.pro'
 ```
 
-Also, you may compile and initialize an *IDL software package*
-(i.e. a self consistent collection of IDL routines) as follows:
+The ultimate goal of **gcompile** is to list the IDL code dependencies in the code itself, rather than using the `IDL_PATH` system variable.
 
-```IDL
-gcompile, /package, '/path/to/myPackage/make_myPackage.pro'
-```
+The advantages of this approach are:
 
-The `gcompile` procedure store a list of already compiled 
-routines in order to avoid unnecessary recompilation.  To clear
-this list (and honour subsequent compilation requests):
+ * avoid changing the `IDL_PATH` system variable to include new libraries/routines;
 
-```IDL
-gcompile, /clear
-```
+ * compile exactly the routines needed by your code, avoiding incompatibilities among various copies potentially present in IDL_PATH;
 
-***
+ * work with monolithic package libraries, characterized by their path, ensuring reproducibility of results;
 
-Author: Giorgio Calderone
+ * ensure all packages dependencies are satisfied.
 
-E-mail: giorgio.calderone@gmail.com
+If all the user routines are handled through **gcompile**, the `IDL_PATH` variable will contains only the paths to the IDL default system libraries and to the path of the `gcompile.pro` file.
 
 ***
 
+The purpose of `gcompile` is actually very similar to [`file_compile`](https://www.physics.wisc.edu/~craigm/idl/down/file_compile.pro) by Craig Markwardt.  The differences between `gcompile` and `file_compile` are as follows:
+
+* `gcompile` issues an error when compilation fails, while `file_compile` handles the errors through keywords;
+
+* `gcompile` allows compilation of several source files at once (with the `/hold` keyword);
+
+* `gcompile` is deployed with the `gcompile_makepkg`, a Perl script allowing to automatically generate the IDL code to build an [*IDL package*](https://github.com/gcalderone/gcompile/wiki/Building-a-package)

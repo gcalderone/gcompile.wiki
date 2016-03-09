@@ -1,4 +1,3 @@
-Download the [**gcompile** library](https://github.com/gcalderone/gcompile/archive/master.zip), unpack the files in a local directory on your
-computer, and add the path to the `IDL_PATH` system variable.
+Download the [`gcompile.pro`](https://github.com/gcalderone/gcompile/blob/master/gcompile.pro) and store it in a directory accessible through the `IDL_PATH` system variable.
 
 **gcompile** has no dependencies.
