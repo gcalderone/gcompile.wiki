@@ -12,7 +12,8 @@ An IDL package can be easily prepared using the `gcompile_makepkg` Perl script:
 ```IDL
   gcompile_PACKAGE_NAME, '/path/to/the/package'`
 ```
-  Alternatively you may copy `gcompile_PACKAGE_NAME.pro` in the `/path/to/the/package` directory and call `gcompile_PACKAGE_NAME` without any argument. In this case `gcompile_PACKAGE_NAME.pro` should be explicitly compiled using either the .COMPILE command or the "@" syntax.
+
+* Alternatively you may copy `gcompile_PACKAGE_NAME.pro` in the `/path/to/the/package` directory and call `gcompile_PACKAGE_NAME` without any argument. In this case `gcompile_PACKAGE_NAME.pro` should be explicitly compiled using either the .COMPILE command or the "@" syntax.
 
 
 
